@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--   Created using wxMaxima 20.12.1   -->
+<!--https://wxMaxima-developers.github.io/wxmaxima/-->
+
+<wxMaximaDocument version="1.5" zoom="100" activecell="57">
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A: matrix(</line>
+<line> [1,2,3], </line>
+<line> [0,1,4], </line>
+<line> [5,6,0]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o1)	">(%o1) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><n>2</n></mtd><mtd><n>3</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>1</n></mtd><mtd><n>4</n></mtd></mtr><mtr><mtd><n>5</n></mtd><mtd><n>6</n></mtd><mtd><n>0</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>determinant(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o2)	">(%o2) </lbl><n>1</n>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>invert(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o3)	">(%o3) </lbl><tb roundedParens="true"><mtr><mtd><v>−</v><n>24</n></mtd><mtd><n>18</n></mtd><mtd><n>5</n></mtd></mtr><mtr><mtd><n>20</n></mtd><mtd><v>−</v><n>15</n></mtd><mtd><v>−</v><n>4</n></mtd></mtr><mtr><mtd><v>−</v><n>5</n></mtd><mtd><n>4</n></mtd><mtd><n>1</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>cofactor(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o4)	">(%o4) </lbl><fn><r><fnm>cofactor</fnm></r><r><p><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><n>2</n></mtd><mtd><n>3</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>1</n></mtd><mtd><n>4</n></mtd></mtr><mtr><mtd><n>5</n></mtd><mtd><n>6</n></mtd><mtd><n>0</n></mtd></mtr></tb></p></r></fn>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>adjoint(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o6)	">(%o6) </lbl><tb roundedParens="true"><mtr><mtd><v>−</v><n>24</n></mtd><mtd><n>18</n></mtd><mtd><n>5</n></mtd></mtr><mtr><mtd><n>20</n></mtd><mtd><v>−</v><n>15</n></mtd><mtd><v>−</v><n>4</n></mtd></mtr><mtr><mtd><v>−</v><n>5</n></mtd><mtd><n>4</n></mtd><mtd><n>1</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>for i:1 thru 3 do-</line>
+<line>for j:1 thru 3 do-</line>
+<line>print(i,j,(-1)^(i+j).determinant(minor(A, i, j)));</line>
+</editor>
+</input>
+<output>
+<mth><n breakline="true">1</n><st> </st><n>1</n><st> </st><v>−</v><n>24</n><st> </st><n breakline="true">1</n><st> </st><n>2</n><st> </st><n>20</n><st> </st><n breakline="true">1</n><st> </st><n>3</n><st> </st><v>−</v><n>5</n><st> </st><n breakline="true">2</n><st> </st><n>1</n><st> </st><n>18</n><st> </st><n breakline="true">2</n><st> </st><n>2</n><st> </st><v>−</v><n>15</n><st> </st><n breakline="true">2</n><st> </st><n>3</n><st> </st><n>4</n><st> </st><n breakline="true">3</n><st> </st><n>1</n><st> </st><n>5</n><st> </st><n breakline="true">3</n><st> </st><n>2</n><st> </st><v>−</v><n>4</n><st> </st><n breakline="true">3</n><st> </st><n>3</n><st> </st><n>1</n><st> </st><lbl altCopy="(%o27)	">(%o27) </lbl><v>done</v>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>echelon(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o30)	">(%o30) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><f><r><n>6</n></r><r><n>5</n></r></f></mtd><mtd><n>0</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>1</n></mtd><mtd><n>4</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><n>1</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>rank(A);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o31)	">(%o31) </lbl><n>3</n>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>eq1:x-y+2*z=-3;</line>
+<line>eq2:x+2*y+3*z=-5;</line>
+<line>eq3:3*x-4*y-5*z=13;</line>
+<line>AM:augcoefmatrix([eq1,eq2,eq3],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o89)	">(%o89) </lbl><n>2</n><h>·</h><v>z</v><v>−</v><v>y</v><v>+</v><v>x</v><v>=</v><v>−</v><n>3</n><lbl altCopy="(%o90)	">(%o90) </lbl><n>3</n><h>·</h><v>z</v><v>+</v><n>2</n><h>·</h><v>y</v><v>+</v><v>x</v><v>=</v><v>−</v><n>5</n><lbl altCopy="(%o91)	">(%o91) </lbl><v>−</v><n>5</n><h>·</h><v>z</v><v>−</v><n>4</n><h>·</h><v>y</v><v>+</v><n>3</n><h>·</h><v>x</v><v>=</v><n>13</n><lbl altCopy="(%o92)	">(%o92) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><v>−</v><n>1</n></mtd><mtd><n>2</n></mtd><mtd><n>3</n></mtd></mtr><mtr><mtd><n>1</n></mtd><mtd><n>2</n></mtd><mtd><n>3</n></mtd><mtd><n>5</n></mtd></mtr><mtr><mtd><n>3</n></mtd><mtd><v>−</v><n>4</n></mtd><mtd><v>−</v><n>5</n></mtd><mtd><v>−</v><n>13</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>triangularize(AM);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o96)	">(%o96) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><v>−</v><n>1</n></mtd><mtd><n>2</n></mtd><mtd><n>3</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>3</n></mtd><mtd><n>1</n></mtd><mtd><n>2</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><v>−</v><n>32</n></mtd><mtd><v>−</v><n>64</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>linsolve([x-y+2*z=3,3*y+z=2,-32*z=-64],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o101)	">(%o101) </lbl><r list="true"><t listdelim="true">[</t><v>x</v><v>=</v><v>−</v><n>1</n><fnm>,</fnm><v>y</v><v>=</v><n>0</n><fnm>,</fnm><v>z</v><v>=</v><n>2</n><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>eq4:4*y+3*z=-8;</line>
+<line>eq5:2*x-z=-2;</line>
+<line>eq6:3*x+2*y=-5;</line>
+<line>BM:augcoefmatrix([eq4,eq5,eq6],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o106)	">(%o106) </lbl><n>3</n><h>·</h><v>z</v><v>+</v><n>4</n><h>·</h><v>y</v><v>=</v><v>−</v><n>8</n><lbl altCopy="(%o107)	">(%o107) </lbl><n>2</n><h>·</h><v>x</v><v>−</v><v>z</v><v>=</v><v>−</v><n>2</n><lbl altCopy="(%o108)	">(%o108) </lbl><n>2</n><h>·</h><v>y</v><v>+</v><n>3</n><h>·</h><v>x</v><v>=</v><v>−</v><n>5</n><lbl altCopy="(%o109)	">(%o109) </lbl><tb roundedParens="true"><mtr><mtd><n>0</n></mtd><mtd><n>4</n></mtd><mtd><n>3</n></mtd><mtd><n>8</n></mtd></mtr><mtr><mtd><n>2</n></mtd><mtd><n>0</n></mtd><mtd><v>−</v><n>1</n></mtd><mtd><n>2</n></mtd></mtr><mtr><mtd><n>3</n></mtd><mtd><n>2</n></mtd><mtd><n>0</n></mtd><mtd><n>5</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>triangularize(BM);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o110)	">(%o110) </lbl><tb roundedParens="true"><mtr><mtd><n>2</n></mtd><mtd><n>0</n></mtd><mtd><v>−</v><n>1</n></mtd><mtd><n>2</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>8</n></mtd><mtd><n>6</n></mtd><mtd><n>16</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><v>−</v><n>16</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>linsolve([2*x-z=2,8*y+6*z=16,0*x+0*y+0*z=-16],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o112)	">(%o112) </lbl><r list="true"><t listdelim="true">[</t><fnm></fnm><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>eq7:x+y+z=-7;</line>
+<line>eq8:3*x-2*y-z=-4;</line>
+<line>eq9:x+6*y+5*z=-24;</line>
+<line>CM:augcoefmatrix([eq7,eq8,eq9],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o113)	">(%o113) </lbl><v>z</v><v>+</v><v>y</v><v>+</v><v>x</v><v>=</v><v>−</v><n>7</n><lbl altCopy="(%o114)	">(%o114) </lbl><v>−</v><v>z</v><v>−</v><n>2</n><h>·</h><v>y</v><v>+</v><n>3</n><h>·</h><v>x</v><v>=</v><v>−</v><n>4</n><lbl altCopy="(%o115)	">(%o115) </lbl><n>5</n><h>·</h><v>z</v><v>+</v><n>6</n><h>·</h><v>y</v><v>+</v><v>x</v><v>=</v><v>−</v><n>24</n><lbl altCopy="(%o116)	">(%o116) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><n>1</n></mtd><mtd><n>1</n></mtd><mtd><n>7</n></mtd></mtr><mtr><mtd><n>3</n></mtd><mtd><v>−</v><n>2</n></mtd><mtd><v>−</v><n>1</n></mtd><mtd><n>4</n></mtd></mtr><mtr><mtd><n>1</n></mtd><mtd><n>6</n></mtd><mtd><n>5</n></mtd><mtd><n>24</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>triangularize(CM);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o117)	">(%o117) </lbl><tb roundedParens="true"><mtr><mtd><n>1</n></mtd><mtd><n>1</n></mtd><mtd><n>1</n></mtd><mtd><n>7</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><v>−</v><n>5</n></mtd><mtd><v>−</v><n>4</n></mtd><mtd><v>−</v><n>17</n></mtd></mtr><mtr><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><n>0</n></mtd><mtd><n>0</n></mtd></mtr></tb>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>linsolve([x+y+z=7,-5*y-4*z=-17],[x,y,z]);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o118)	">(%o118) </lbl><r list="true"><t listdelim="true">[</t><v>x</v><v>=</v><v>−</v><f><r><v tooltip="A variable that can be assigned a number to. Often used by solve() and algsys(), if there is an infinite number of results.">%r1</v><v>−</v><n>18</n></r><r><n>5</n></r></f><fnm>,</fnm><v>y</v><v>=</v><v>−</v><f><r><n>4</n><h>·</h><v tooltip="A variable that can be assigned a number to. Often used by solve() and algsys(), if there is an infinite number of results.">%r1</v><v>−</v><n>17</n></r><r><n>5</n></r></f><fnm>,</fnm><v>z</v><v>=</v><v tooltip="A variable that can be assigned a number to. Often used by solve() and algsys(), if there is an infinite number of results.">%r1</v><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>load(&quot;/home/dsc1/Desktop/Arin/mbe5.mac&quot;);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o1) &quot;/home/dsc1/Desktop/Arin/mbe5.mac&quot;</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A: matrix(</line>
+<line> [1,2,3], </line>
+<line> [5,6,7], </line>
+<line> [8,9,4]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o2) matrix([1,2,3],[5,6,7],[8,9,4])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>B: matrix(</line>
+<line> [5], </line>
+<line> [8], </line>
+<line> [2]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o3) matrix([5],[8],[2])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>X: [x1,x2,x3];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o7) [x1,x2,x3]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>gauss_jordan(A,B,X);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o8) [x1 = −17/8,x2 = 3/2,x3 = 11/8]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A: matrix(</line>
+<line> [0,4,3], </line>
+<line> [2,0,-1], </line>
+<line> [3,2,0]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o9) matrix([0,4,3],[2,0,−1],[3,2,0])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>B: matrix(</line>
+<line> [8], </line>
+<line> [2], </line>
+<line> [5]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o10) matrix([8],[2],[5])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>gauss_jordan(A,B,X);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true"> inconsistent problem: no solution  </t><t breakline="true">(%o11) done</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A: matrix(</line>
+<line> [1,1,1], </line>
+<line> [3,-2,-1], </line>
+<line> [1,6,5]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o12) matrix([1,1,1],[3,−2,−1],[1,6,5])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>B: matrix(</line>
+<line> [7], </line>
+<line> [4], </line>
+<line> [24]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o13) matrix([7],[4],[24])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>gauss_jordan(A,B,X);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true"> solution depends on  1  arbitrary parameter(s) </t><t breakline="true"> transfer to solve  </t><t breakline="true">solve: dependent equations eliminated: (3)</t><t breakline="true">(%o14) [x1 = −(%r1−18)/5,x2 = −(4*%r1−17)/5,x3 = %r1]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>v1:[1,2,3];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o15) [1,2,3]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>v2:[2,3,6];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o16) [2,3,6]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>v3:[3,4,5];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o17) [3,4,5]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A:matrix();</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o18) matrix()</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>addcol(A,v1,v2,v3);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o19) matrix([1,2,3],[2,3,4],[3,6,5])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>B:determinant(%);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o20) 4</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>if (B=0) then print(&quot;VECTORS ARE LINEARLY DEPENDENT&quot;) else print(&quot;VECTORS ARE LINEARLY INDEPENDENT&quot;);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">VECTORS ARE LINEARLY INDEPENDENT </t><t breakline="true">(%o21) &quot;VECTORS ARE LINEARLY INDEPENDENT&quot;</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>V:[x,y,z];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o22) [x,y,z]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>var:[u,v,w];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o23) [u,v,w]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>equation: [u+2*v+3*w=x,2*u+3*v+4*w=y,3*u+6*v+5*w=z];</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o24) [3*w+2*v+u = x,4*w+3*v+2*u = y,5*w+6*v+3*u = z]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>linsolve(equation,var);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o25) [u = −(z−8*y+9*x)/4,v = (z−2*y+x)/2,w = (3*x−z)/4]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>A: matrix(</line>
+<line> [4,1,0], </line>
+<line> [0,3,0], </line>
+<line> [0,0,2]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o27) matrix([4,1,0],[0,3,0],[0,0,2])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>eigenvalues(A);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o28) [[2,3,4],[1,1,1]]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>eigenvectors(A);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o29) [[[2,3,4],[1,1,1]],[[[0,0,1]],[[1,−1,0]],[[1,0,0]]]]</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>P: matrix(</line>
+<line> [0,0,1], </line>
+<line> [1,-1,0], </line>
+<line> [1,0,0]</line>
+<line>);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o30) matrix([0,0,1],[1,−1,0],[1,0,0])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>det: determinant(P);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o31) 1</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>if (det=0) then print(&quot;A is not diagonalizable&quot;) else print(&quot;A is  diagonalizable&quot;);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">A is  diagonalizable </t><t breakline="true">(%o32) &quot;A is  diagonalizable&quot;</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>charpoly(A,x);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o33) (2−x)*(3−x)*(4−x)</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>expand(%);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o34) (−x^3)+9*x^2−26*x+24</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>-A^^3+9*A^^2-26*A+24*ident(3);</line>
+</editor>
+</input>
+<output>
+<mth><t breakline="true">(%o35) matrix([0,0,0],[0,0,0],[0,0,0])</t>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>load(vect);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o1)	">(%o1) </lbl><st>/usr/share/maxima/5.45.1/share/vector/vect.mac</st>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>grad(x^2+y^2+z^2);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o2)	">(%o2) </lbl><fn><r><fnm>grad</fnm></r><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></fn>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>express(%);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o3)	">(%o3) </lbl><r list="true"><t listdelim="true">[</t><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>x</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><fnm>,</fnm><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>y</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><fnm>,</fnm><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>z</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>ev(%, diff);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o4)	">(%o4) </lbl><r list="true"><t listdelim="true">[</t><n>2</n><h>·</h><v>x</v><fnm>,</fnm><n>2</n><h>·</h><v>y</v><fnm>,</fnm><n>2</n><h>·</h><v>z</v><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>vect:[x+y^2+z,x+y+z^2,x^2+y^2+8*z];</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o5)	">(%o5) </lbl><r list="true"><t listdelim="true">[</t><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><v>x</v><fnm>,</fnm><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><v>y</v><v>+</v><v>x</v><fnm>,</fnm><n>8</n><h>·</h><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>express(div(vect));</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o6)	">(%o6) </lbl><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>y</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><v>y</v><v>+</v><v>x</v></p></r></d><v>+</v><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>z</v></r></f><h>·</h><r><p><n>8</n><h>·</h><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><v>+</v><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>x</v></r></f><h>·</h><r><p><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><v>x</v></p></r></d>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>ev(% , diff);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o7)	">(%o7) </lbl><n>10</n>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>express(curl(vect));</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o8)	">(%o8) </lbl><r list="true"><t listdelim="true">[</t><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>y</v></r></f><h>·</h><r><p><n>8</n><h>·</h><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><v>−</v><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>z</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><v>y</v><v>+</v><v>x</v></p></r></d><fnm>,</fnm><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>z</v></r></f><h>·</h><r><p><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><v>x</v></p></r></d><v>−</v><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>x</v></r></f><h>·</h><r><p><n>8</n><h>·</h><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><e><r><v>x</v></r><r><n>2</n></r></e></p></r></d><fnm>,</fnm><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>x</v></r></f><h>·</h><r><p><e><r><v>z</v></r><r><n>2</n></r></e><v>+</v><v>y</v><v>+</v><v>x</v></p></r></d><v>−</v><d><f diffstyle="yes"><r><s>d</s></r><r><s>d</s><h>·</h><v>y</v></r></f><h>·</h><r><p><v>z</v><v>+</v><e><r><v>y</v></r><r><n>2</n></r></e><v>+</v><v>x</v></p></r></d><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+<cell type="code">
+<input>
+<editor type="input">
+<line>ev(%, diff);</line>
+</editor>
+</input>
+<output>
+<mth><lbl altCopy="(%o9)	">(%o9) </lbl><r list="true"><t listdelim="true">[</t><n>2</n><h>·</h><v>y</v><v>−</v><n>2</n><h>·</h><v>z</v><fnm>,</fnm><n>1</n><v>−</v><n>2</n><h>·</h><v>x</v><fnm>,</fnm><n>1</n><v>−</v><n>2</n><h>·</h><v>y</v><t listdelim="true">]</t></r>
+</mth></output>
+</cell>
+
+</wxMaximaDocument>
